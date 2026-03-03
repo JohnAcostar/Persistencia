@@ -1,6 +1,8 @@
 package logica;
 
-public class Curso {
+import java.io.Serializable;
+
+public class Curso implements Serializable{
 	private String nombre;
 	private int creditos;
 	public String getNombre() {
@@ -20,6 +22,9 @@ public class Curso {
 		this.creditos = creditos;
 	}
 	
-	
+	@Override
+	public String toString() {
+		return this.nombre + "\t" + this.creditos;
+	}
 	
 }
